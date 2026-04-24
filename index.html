@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoMemo - Beautiful Note Taking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Background Animated Blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    
+    <div class="container">
+        <header>
+            <h1>NeoMemo</h1>
+            <p>Your thoughts, elegantly stored.</p>
+        </header>
+
+        <main id="memo-grid" class="memo-grid">
+            <!-- Memos will be injected here via JavaScript -->
+        </main>
+    </div>
+
+    <!-- Floating Action Button -->
+    <button id="fab" class="fab" aria-label="Add Memo">
+        <i data-lucide="plus"></i>
+    </button>
+
+    <!-- Modal for Adding/Editing -->
+    <div id="modal-overlay" class="modal-overlay hidden">
+        <div class="modal">
+            <div class="modal-header">
+                <h2 id="modal-title">New Memo</h2>
+                <button id="close-modal" class="icon-button"><i data-lucide="x"></i></button>
+            </div>
+            <div class="modal-body">
+                <input type="text" id="memo-title-input" placeholder="Title" autocomplete="off">
+                <textarea id="memo-content-input" placeholder="Write your thoughts here..."></textarea>
+            </div>
+            <div class="modal-footer">
+                <button id="save-memo" class="primary-button">Save</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
